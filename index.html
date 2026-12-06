@@ -1,12 +1,66 @@
 <!doctype html>
-<html lang="pt-BR"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Felipe Ramon · Portfólio</title>
-<meta name="description" content="Trabalhos de pesquisa e análise de dados de comércio exterior de Felipe Ramon.">
+<meta name="description" content="Pesquisas e ferramentas de análise de dados de comércio exterior por Felipe Ramon.">
+<link rel="canonical" href="https://feliperamon123.github.io/">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f1ede5;color:#292822;font:1.02rem/1.5 system-ui,sans-serif}main{max-width:64rem;margin:auto;padding:clamp(1.7rem,6vw,5rem) clamp(1rem,5vw,2.5rem)}h1,h2,p{margin:0 0 .6em}.name{margin:0 0 2rem;font-size:1rem;font-weight:700;display:flex;align-items:center;gap:.6rem}.name:before{content:'';width:.62rem;height:.62rem;background:#b34d3d;border-radius:50%}h1{font-size:clamp(2.45rem,7vw,5rem);letter-spacing:-.062em;line-height:1.02;margin-bottom:.35em}.summary{max-width:39ch;color:#564e43}.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin-top:2.25rem}.tile{display:block;border:1px solid #bcb2a4;border-radius:.28rem;padding:1.3rem;background:#f8f5f0;color:inherit;text-decoration:none}.tile h2{font-size:clamp(1.25rem,3vw,1.85rem);line-height:1.1;letter-spacing:-.024em}.tile p{color:#564e43}.tile span{display:inline-block;margin-top:.4rem;color:#963b2d;font-weight:700;border-bottom:1px solid}.tile:hover{border-color:#963b2d}.tile:focus-visible{outline:3px solid #963b2d;outline-offset:4px}@media(max-width:660px){.tiles{grid-template-columns:1fr}}
+[hidden]{display:none!important}.masthead{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:clamp(1.6rem,5vw,3rem)}.name{margin:0}.language{display:flex;gap:.25rem;border:1px solid #bcb2a4;border-radius:.28rem;padding:.2rem;background:#f8f5f0}.language button{appearance:none;border:0;border-radius:.16rem;background:none;color:#564e43;font:700 .84rem/1 system-ui,sans-serif;min-width:2.7rem;min-height:2.55rem;cursor:pointer}.language button[aria-pressed="true"]{background:#292822;color:#f8f5f0}.language button:focus-visible,a:focus-visible{outline:3px solid #963b2d;outline-offset:3px}h1{font-family:Georgia,serif;letter-spacing:-.056em}.tile span[aria-hidden]{border:0}.source{margin-top:1.6rem;font-size:.89rem}.source a{color:#963b2d;text-underline-offset:.15em}section+section{margin-top:3rem;padding-top:2rem;border-top:1px solid #bcb2a4}section[hidden]+section{margin-top:0;padding-top:0;border:0}
 </style>
-<main><p class="name">Felipe Ramon</p><h1>Dados de<br>comércio exterior</h1><p class="summary">Pesquisas e ferramentas para entender o comércio entre países e dentro deles.</p>
+</head>
+<body>
+<main>
+<header class="masthead">
+<p class="name">Felipe Ramon</p>
+<div class="language" role="group" aria-label="Idioma / Language" hidden>
+<button type="button" data-language="pt" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button>
+<button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+</div>
+</header>
+<section id="pt" lang="pt-BR" aria-labelledby="title-pt">
+<h1 id="title-pt">Dados de<br>comércio exterior</h1>
+<p class="summary">Pesquisas e ferramentas para entender o comércio entre países e dentro deles.</p>
 <div class="tiles">
-<a class="tile" href="./paper-subnational-trade-data/"><h2>Dados subnacionais de comércio</h2><p>Uma apresentação do artigo sobre como localizar, tratar e comparar dados regionais na América Latina.</p><span>Ler a apresentação →</span></a>
-<a class="tile" href="https://feliperamon123.github.io/us-brazil-tariff-monitor/"><h2>Monitor de Tarifas EUA–Brasil</h2><p>Dados por produto para acompanhar a exposição das exportações brasileiras às tarifas dos EUA.</p><span>Abrir o monitor →</span></a>
-</div></main></html>
+<a class="tile" href="./paper-subnational-trade-data/"><h2>Paper: Dados subnacionais de comércio exterior</h2><p>Uma apresentação do artigo sobre como localizar, tratar e comparar dados regionais na América Latina.</p><span>Ler a apresentação</span> <span aria-hidden="true">→</span></a>
+<a class="tile" href="./us-brazil-tariff-monitor/"><h2>Monitor de Tarifas EUA–Brasil</h2><p>Dados por produto para acompanhar a exposição das exportações brasileiras às tarifas dos EUA.</p><span>Abrir o monitor</span> <span aria-hidden="true">→</span></a>
+</div>
+<p class="source"><a href="https://github.com/FelipeRamon123">Perfil e repositórios no GitHub</a></p>
+</section>
+<section id="en" lang="en" aria-labelledby="title-en">
+<h1 id="title-en">Foreign trade<br>data</h1>
+<p class="summary">Research and tools to understand trade across and within countries.</p>
+<div class="tiles">
+<a class="tile" href="./paper-subnational-trade-data/"><h2>Paper: Subnational Foreign Trade Data</h2><p>A walkthrough of the paper on finding, processing and comparing regional trade data in Latin America.</p><span>Read the walkthrough</span> <span aria-hidden="true">→</span></a>
+<a class="tile" href="./us-brazil-tariff-monitor/"><h2>U.S.–Brazil Tariff Monitor</h2><p>Product-level data tracking the exposure of Brazilian exports to U.S. tariffs.</p><span>Open the monitor</span> <span aria-hidden="true">→</span></a>
+</div>
+<p class="source"><a href="https://github.com/FelipeRamon123">GitHub profile and repositories</a></p>
+</section>
+</main>
+<script>
+(() => {
+  const group = document.querySelector(".language");
+  const buttons = [...group.querySelectorAll("button")];
+  function select(language) {
+    const isEnglish = language === "en";
+    document.documentElement.lang = isEnglish ? "en" : "pt-BR";
+    document.title = isEnglish ? "Felipe Ramon · Portfolio" : "Felipe Ramon · Portfólio";
+    document.getElementById("pt").hidden = isEnglish;
+    document.getElementById("en").hidden = !isEnglish;
+    for (const button of buttons) button.setAttribute("aria-pressed", String(button.dataset.language === language));
+  }
+  select(new URL(location.href).searchParams.get("lang") === "en" ? "en" : "pt");
+  group.hidden = false;
+  for (const button of buttons) button.addEventListener("click", () => {
+    select(button.dataset.language);
+    const url = new URL(location.href);
+    if (button.dataset.language === "en") url.searchParams.set("lang", "en");
+    else url.searchParams.delete("lang");
+    try { history.replaceState(null, "", url.href); } catch (_) {}
+  });
+})();
+</script>
+</body>
+</html>
