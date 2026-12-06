@@ -30,6 +30,21 @@
 .featured .project-preview{align-self:center;width:100%;max-width:100%}.featured .tile-copy .venue{font-size:.83rem;line-height:1.4;color:#6f4a3b;font-weight:680;margin:.8rem 0 0}.end{justify-content:flex-end}
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:1.2rem;padding-top:2.35rem}.hero h1{font-size:clamp(2.5rem,9.7vw,4.7rem)}.hero-visual{padding-block:.8rem .8rem;padding-inline:0 .48rem}.hero-mark{right:0;top:-.65rem;width:4.85rem}.hero-photo{box-shadow:.43rem .43rem 0 #e3d3bf}.hero-visual .connect{bottom:-.42rem;left:-.42rem}.end{padding-block:1.3rem 1.8rem}}
 @media(max-width:360px){.hero h1{font-size:2.3rem}.orange-disc{width:2.45rem}}
+
+.hero-carousel{position:relative;z-index:1;min-width:0;background:var(--panel);border:1px solid #b4a698;box-shadow:.65rem .65rem 0 #e3d3bf}
+.carousel-window{display:grid;aspect-ratio:1.86;align-items:stretch;background:#fff;overflow:hidden}
+.carousel-slide{grid-area:1/1;min-width:0;min-height:0;display:block}.carousel-slide img{width:100%;height:100%;display:block;object-fit:contain}
+.carousel-slide.is-entering img{animation:carousel-in .46s ease-out both}@keyframes carousel-in{from{opacity:.4;transform:translateX(.48rem)}to{opacity:1;transform:translateX(0)}}
+.carousel-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.1rem .45rem;border-top:1px solid var(--line);padding:.17rem .38rem .17rem .7rem;min-height:2.9rem}.carousel-caption{font-size:.78rem;line-height:1.2;font-weight:680;color:var(--muted);padding:.4rem 0}.carousel-controls{display:flex;align-items:center;gap:.12rem}.carousel-controls button{cursor:pointer;color:#693c2c;background:transparent;border:0;border-radius:.16rem;font:680 .75rem system-ui,sans-serif;min-width:2.7rem;min-height:2.7rem;padding:.3rem .38rem}.carousel-controls button:hover{background:#ecdfd0}.carousel-controls [data-prev],.carousel-controls [data-next]{font-size:1.22rem}.carousel-counter{font:620 .73rem system-ui,sans-serif;color:var(--muted);white-space:nowrap}
+@media(max-width:850px){.hero-carousel{box-shadow:.43rem .43rem 0 #e3d3bf}}
+@media(prefers-reduced-motion:reduce){.carousel-slide.is-entering img{animation:none}}
+
+.hero{display:block;padding-block:clamp(2.35rem,6vw,5.1rem) clamp(2.1rem,5vw,4.2rem)}.hero h1{font-size:clamp(2.6rem,7vw,6.25rem);max-width:13ch}
+.hero>.connect{width:clamp(8rem,27vw,24rem);right:var(--gutter);top:23%;opacity:.57;color:#8b4b34}
+.featured .tile-copy{order:0}.featured a.tile-link{text-decoration:none}.featured a.tile-link:hover b,.featured a.tile-link:focus-visible b{transform:translateX(.27rem)}
+.hero-carousel{box-shadow:none;border-block:0;border-right:0;align-self:stretch;display:flex;flex-direction:column}.carousel-window{flex:1}.carousel-caption{padding-block:.36rem}
+@media(max-width:760px){.hero{padding-block:2.25rem 1.95rem}.hero h1{font-size:clamp(2.35rem,9.6vw,4.7rem);max-width:13ch}.hero>.connect{width:clamp(3.4rem,17vw,7rem);top:1.2rem;right:var(--gutter);opacity:.6}.hero-carousel{border:0;border-top:1px solid var(--line)}}
+@media(max-width:360px){.hero>.connect{top:.7rem;right:.75rem;width:3.4rem}}
 </style>
 </head>
 <body>
@@ -42,16 +57,17 @@
 </div>
 </header>
 <section id="pt" lang="pt-BR" aria-labelledby="title-pt">
-<div class="frame hero">
-<div class="hero-copy"><span class="orange-disc" aria-hidden="true"></span><h1 id="title-pt">Dados de<br>comércio exterior</h1>
-<p class="summary">Pesquisas e ferramentas para entender o comércio entre países e dentro deles.</p></div>
-<div class="hero-visual">
-<svg class="hero-mark" viewBox="0 0 200 116" aria-hidden="true" focusable="false" fill="none"><path d="M17 111 63 5M87 111 133 5M142 111 188 5M44 52h116M33 77h116" stroke="currentColor" stroke-width="1.5"/><circle cx="44" cy="52" r="4.5" fill="#f2ece1" stroke="currentColor"/><circle cx="149" cy="77" r="4.5" fill="#c45b32"/></svg>
-<figure class="hero-photo"><img src="./assets/portfolio/felipe-sbbd-2025.webp" decoding="async" alt="Felipe Ramon apresentando o artigo no SBBD, em Fortaleza"></figure>
-<svg class="connect" viewBox="0 0 350 210" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" opacity=".41" stroke-width="1.15"><path d="M22 166 97 102 172 130 230 52 324 22M97 102 119 35M172 130 275 173 324 22M230 52 275 173"/><circle cx="22" cy="166" r="3" fill="#f2ece1"/><circle cx="97" cy="102" r="5" fill="#f2ece1"/><circle cx="119" cy="35" r="3.5" fill="#f2ece1"/><circle cx="172" cy="130" r="5" fill="#f2ece1"/><circle cx="230" cy="52" r="6" fill="#f2ece1"/><circle cx="275" cy="173" r="4" fill="#f2ece1"/><circle cx="324" cy="22" r="3.5" fill="#f2ece1"/></g><circle cx="230" cy="52" r="2.25" fill="currentColor"/><circle cx="97" cy="102" r="2" fill="#30483f"/></svg>
+<div class="frame hero"><div class="hero-copy"><h1 id="title-pt">Dados de<br>comércio exterior</h1>
+<p class="summary">Pesquisas e ferramentas para entender o comércio entre países e dentro deles.</p></div><svg class="connect" viewBox="0 0 368 165" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.05"><path d="M14 138C73 136 93 116 125 93S179 51 217 60 268 114 306 92 338 44 363 14"/><path d="M86 137C123 130 149 119 179 90S236 25 279 29 329 39 355 6" opacity=".55"/><path d="M124 93C158 83 189 92 219 110S279 144 315 122" opacity=".55"/><circle cx="125" cy="93" r="4" fill="#f2ece1"/><circle cx="217" cy="60" r="4" fill="#f2ece1"/><circle cx="306" cy="92" r="4" fill="#f2ece1"/></g><circle cx="279" cy="29" r="9" fill="#c65b31"/></svg></div>
+<div class="frame featured-wrap"><article class="featured"><div class="tile-copy"><h2>Paper: Dados subnacionais de comércio exterior</h2><p class="venue">Apresentado no 40º Simpósio Brasileiro de Banco de Dados (SBBD), Fortaleza, Ceará, 2025.</p><p>Como localizar, tratar e comparar dados regionais na América Latina.</p><a class="tile-link" href="./paper-subnational-trade-data/">Ler a apresentação <b aria-hidden="true">→</b></a></div><div class="hero-carousel" role="group" aria-label="Imagens do artigo" data-pause="Pausar" data-play="Reproduzir">
+<div class="carousel-window">
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Apresentação no SBBD"><img src="./assets/portfolio/felipe-sbbd-2025.webp" decoding="async" alt="Felipe Ramon apresentando o artigo no SBBD, em Fortaleza"></a>
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Página do artigo" hidden><img src="./assets/portfolio/paper-page-preview.webp" decoding="async" alt="Captura da abertura da página do artigo"></a>
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Figura 1 · Nomenclatura" hidden><img src="./paper-subnational-trade-data/figure-1-nomenclature-original.png" decoding="async" alt="Figura original sobre a nomenclatura de dados"></a>
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Figura 2 · Metodologia" hidden><img src="./paper-subnational-trade-data/figure-2-sftd-original.png" decoding="async" alt="Figura original sobre a arquitetura da metodologia"></a>
 </div>
-</div>
-<div class="frame featured-wrap"><a class="tile featured" href="./paper-subnational-trade-data/"><figure class="project-preview"><img src="./assets/portfolio/paper.webp" alt="Diagrama original da arquitetura de dados do artigo" decoding="async"></figure><div class="tile-copy"><h2>Paper: Dados subnacionais de comércio exterior</h2><p class="venue">Apresentado no 40º Simpósio Brasileiro de Banco de Dados (SBBD), Fortaleza, Ceará, 2025.</p><p>Como localizar, tratar e comparar dados regionais na América Latina.</p><span class="tile-link">Ler a apresentação <b aria-hidden="true">→</b></span></div></a></div>
+<div class="carousel-meta"><p class="carousel-caption">Apresentação no SBBD</p><div class="carousel-controls" hidden><button type="button" data-prev aria-label="Imagem anterior">‹</button><span class="carousel-counter">1 / 4</span><button type="button" data-next aria-label="Próxima imagem">›</button><button type="button" data-play>Pausar</button></div></div>
+</div></article></div>
 <div class="shelf" aria-labelledby="tools-pt"><div class="frame"><h2 id="tools-pt" class="shelf-title">Ferramentas de dados</h2><div class="tiles"><a class="tile" href="./us-brazil-tariff-monitor/"><figure class="project-preview"><img src="./assets/portfolio/us-brazil-tariff-monitor.webp" alt="Captura do painel de tarifas EUA–Brasil" decoding="async"></figure><div class="tile-copy"><h3>Monitor de Tarifas EUA–Brasil</h3><p>Dados por produto sobre a exposição das exportações brasileiras às tarifas dos EUA.</p><span class="tile-link">Abrir o monitor <b aria-hidden="true">→</b></span></div></a>
 <a class="tile" href="./united-states-census-imports-api-showcase/"><figure class="project-preview"><img src="./assets/portfolio/us-census-imports-showcase.webp" alt="Captura do painel de importações baseado nos dados do Census" decoding="async" loading="lazy"></figure><div class="tile-copy"><h3>Explorador de importações dos EUA</h3><p>Painel interativo para comparar produtos e países fornecedores com dados do U.S. Census Bureau.</p><span class="tile-link">Abrir o explorador <b aria-hidden="true">→</b></span></div></a>
 <a class="tile" href="https://github.com/FelipeRamon123/official-data-api-toolkit/blob/main/README.pt-BR.md"><figure class="project-preview"><img src="./assets/portfolio/toolkit.webp" alt="Trecho da documentação com os módulos disponíveis" decoding="async" loading="lazy"></figure><div class="tile-copy"><h3>Toolkit de APIs de dados oficiais</h3><p>Conectores e exemplos em Python e Power Query para consultar bases oficiais.</p><span class="tile-link">Ver código e documentação <b aria-hidden="true">→</b></span></div></a>
@@ -59,16 +75,17 @@
 <footer class="frame end"><p class="source"><a href="https://github.com/FelipeRamon123">Perfil e repositórios no GitHub</a></p></footer>
 </section>
 <section id="en" lang="en" aria-labelledby="title-en">
-<div class="frame hero">
-<div class="hero-copy"><span class="orange-disc" aria-hidden="true"></span><h1 id="title-en">Foreign trade<br>data</h1>
-<p class="summary">Research and tools to understand trade across and within countries.</p></div>
-<div class="hero-visual">
-<svg class="hero-mark" viewBox="0 0 200 116" aria-hidden="true" focusable="false" fill="none"><path d="M17 111 63 5M87 111 133 5M142 111 188 5M44 52h116M33 77h116" stroke="currentColor" stroke-width="1.5"/><circle cx="44" cy="52" r="4.5" fill="#f2ece1" stroke="currentColor"/><circle cx="149" cy="77" r="4.5" fill="#c45b32"/></svg>
-<figure class="hero-photo"><img src="./assets/portfolio/felipe-sbbd-2025.webp" decoding="async" alt="Felipe Ramon presenting the paper at SBBD in Fortaleza"></figure>
-<svg class="connect" viewBox="0 0 350 210" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" opacity=".41" stroke-width="1.15"><path d="M22 166 97 102 172 130 230 52 324 22M97 102 119 35M172 130 275 173 324 22M230 52 275 173"/><circle cx="22" cy="166" r="3" fill="#f2ece1"/><circle cx="97" cy="102" r="5" fill="#f2ece1"/><circle cx="119" cy="35" r="3.5" fill="#f2ece1"/><circle cx="172" cy="130" r="5" fill="#f2ece1"/><circle cx="230" cy="52" r="6" fill="#f2ece1"/><circle cx="275" cy="173" r="4" fill="#f2ece1"/><circle cx="324" cy="22" r="3.5" fill="#f2ece1"/></g><circle cx="230" cy="52" r="2.25" fill="currentColor"/><circle cx="97" cy="102" r="2" fill="#30483f"/></svg>
+<div class="frame hero"><div class="hero-copy"><h1 id="title-en">Foreign trade<br>data</h1>
+<p class="summary">Research and tools to understand trade across and within countries.</p></div><svg class="connect" viewBox="0 0 368 165" fill="none" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="1.05"><path d="M14 138C73 136 93 116 125 93S179 51 217 60 268 114 306 92 338 44 363 14"/><path d="M86 137C123 130 149 119 179 90S236 25 279 29 329 39 355 6" opacity=".55"/><path d="M124 93C158 83 189 92 219 110S279 144 315 122" opacity=".55"/><circle cx="125" cy="93" r="4" fill="#f2ece1"/><circle cx="217" cy="60" r="4" fill="#f2ece1"/><circle cx="306" cy="92" r="4" fill="#f2ece1"/></g><circle cx="279" cy="29" r="9" fill="#c65b31"/></svg></div>
+<div class="frame featured-wrap"><article class="featured"><div class="tile-copy"><h2>Paper: Subnational Foreign Trade Data</h2><p class="venue">Presented at the 40th Brazilian Symposium on Databases (SBBD), Fortaleza, Ceará, 2025.</p><p>Finding, processing and comparing regional trade data in Latin America.</p><a class="tile-link" href="./paper-subnational-trade-data/">Read the walkthrough <b aria-hidden="true">→</b></a></div><div class="hero-carousel" role="group" aria-label="Images from the paper" data-pause="Pause" data-play="Play">
+<div class="carousel-window">
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="SBBD presentation"><img src="./assets/portfolio/felipe-sbbd-2025.webp" decoding="async" alt="Felipe Ramon presenting the paper at SBBD in Fortaleza"></a>
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Paper website" hidden><img src="./assets/portfolio/paper-page-preview.webp" decoding="async" alt="Screenshot of the opening of the paper’s website"></a>
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Figure 1 · Nomenclature" hidden><img src="./paper-subnational-trade-data/figure-1-nomenclature-original.png" decoding="async" alt="Original figure on data nomenclature"></a>
+<a class="carousel-slide" href="./paper-subnational-trade-data/" data-caption="Figure 2 · Methodology" hidden><img src="./paper-subnational-trade-data/figure-2-sftd-original.png" decoding="async" alt="Original figure on the methodology architecture"></a>
 </div>
-</div>
-<div class="frame featured-wrap"><a class="tile featured" href="./paper-subnational-trade-data/"><figure class="project-preview"><img src="./assets/portfolio/paper.webp" alt="Original diagram of the paper’s data architecture" decoding="async"></figure><div class="tile-copy"><h2>Paper: Subnational Foreign Trade Data</h2><p class="venue">Presented at the 40th Brazilian Symposium on Databases (SBBD), Fortaleza, Ceará, 2025.</p><p>Finding, processing and comparing regional trade data in Latin America.</p><span class="tile-link">Read the walkthrough <b aria-hidden="true">→</b></span></div></a></div>
+<div class="carousel-meta"><p class="carousel-caption">SBBD presentation</p><div class="carousel-controls" hidden><button type="button" data-prev aria-label="Previous image">‹</button><span class="carousel-counter">1 / 4</span><button type="button" data-next aria-label="Next image">›</button><button type="button" data-play>Pause</button></div></div>
+</div></article></div>
 <div class="shelf" aria-labelledby="tools-en"><div class="frame"><h2 id="tools-en" class="shelf-title">Data tools</h2><div class="tiles"><a class="tile" href="./us-brazil-tariff-monitor/"><figure class="project-preview"><img src="./assets/portfolio/us-brazil-tariff-monitor.webp" alt="Screenshot of the U.S.–Brazil tariff dashboard" decoding="async"></figure><div class="tile-copy"><h3>U.S.–Brazil Tariff Monitor</h3><p>Product-level data on Brazilian exports’ exposure to U.S. tariffs.</p><span class="tile-link">Open the monitor <b aria-hidden="true">→</b></span></div></a>
 <a class="tile" href="./united-states-census-imports-api-showcase/"><figure class="project-preview"><img src="./assets/portfolio/us-census-imports-showcase.webp" alt="Screenshot of the Census imports dashboard" decoding="async" loading="lazy"></figure><div class="tile-copy"><h3>U.S. Census Imports API Showcase</h3><p>An interactive dashboard for comparing products and supplier countries using U.S. Census Bureau data.</p><span class="tile-link">Open the dashboard <b aria-hidden="true">→</b></span></div></a>
 <a class="tile" href="https://github.com/FelipeRamon123/official-data-api-toolkit#readme"><figure class="project-preview"><img src="./assets/portfolio/toolkit.webp" alt="Documentation excerpt showing the available modules" decoding="async" loading="lazy"></figure><div class="tile-copy"><h3>Official Data API Toolkit</h3><p>Connectors and examples in Python and Power Query for querying official data sources.</p><span class="tile-link">View code and documentation <b aria-hidden="true">→</b></span></div></a>
@@ -90,6 +107,75 @@
   }
   select(new URL(location.href).searchParams.get("lang") === "en" ? "en" : "pt");
   group.hidden = false;
+
+  const shows = Array.from(document.querySelectorAll(".hero-carousel"));
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  let slide = 0, playing = !reduceMotion.matches, timer = 0, visible = !("IntersectionObserver" in window);
+  const total = 4, delay = 6500;
+  function paint(motion) {
+    for (const show of shows) {
+      const items = [...show.querySelectorAll(".carousel-slide")];
+      items.forEach((item, i) => {
+        item.classList.toggle("is-entering", motion && i === slide);
+        item.hidden = i !== slide;
+      });
+      show.querySelector(".carousel-caption").textContent = items[slide].dataset.caption;
+      show.querySelector(".carousel-counter").textContent = (slide + 1) + " / " + total;
+      const button = show.querySelector("[data-play]");
+      button.textContent = playing ? show.dataset.pause : show.dataset.play;
+    }
+  }
+  function startTimer() {
+    clearTimeout(timer);
+    if (playing && visible && !document.hidden) timer = setTimeout(() => step(1), delay);
+  }
+  function step(direction) {
+    slide = (slide + direction + total) % total;
+    paint(true);
+    startTimer();
+  }
+  for (const show of shows) {
+    show.querySelector(".carousel-controls").hidden = false;
+    show.querySelector("[data-prev]").addEventListener("click", () => step(-1));
+    show.querySelector("[data-next]").addEventListener("click", () => step(1));
+    show.querySelector("[data-play]").addEventListener("click", () => {
+      playing = !playing;
+      paint(false);
+      startTimer();
+    });
+    show.addEventListener("keydown", event => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      step(event.key === "ArrowLeft" ? -1 : 1);
+    });
+  }
+  if ("IntersectionObserver" in window) {
+    const active = new Set();
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) active.add(entry.target);
+        else active.delete(entry.target);
+      }
+      const nextVisible = active.size > 0;
+      if (nextVisible !== visible) {
+        visible = nextVisible;
+        startTimer();
+      }
+    }, {threshold: .18});
+    shows.forEach(show => observer.observe(show));
+  }
+  document.addEventListener("visibilitychange", startTimer);
+  reduceMotion.addEventListener("change", event => {
+    if (event.matches) {
+      playing = false;
+      paint(false);
+      startTimer();
+    }
+  });
+  window.addEventListener("pageshow", startTimer);
+  paint(false);
+  startTimer();
+
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const reveal = new IntersectionObserver(entries => {
       for (const entry of entries) {
