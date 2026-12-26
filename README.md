@@ -5,6 +5,7 @@ Portfolio for research, applied analysis on international trade, and reusable re
 - [US–Brazil Tariff Monitor](https://feliperamon123.github.io/us-brazil-tariff-monitor/): independent project, linked from the portfolio.
 - [U.S. Census Imports API Showcase](https://feliperamon123.github.io/united-states-census-imports-api-showcase/): interactive dashboard for comparing products and supplier countries.
 - [Official Data API Toolkit](https://github.com/FelipeRamon123/official-data-api-toolkit): reusable connectors to official data sources.
+- [Ready to Share](https://github.com/FelipeRamon123/ready-to-share): agent skill for preparing personalized solutions for reusable ZIP or GitHub distribution.
 - [Feedback First Kit](https://github.com/FelipeRamon123/feedback-first-kit): open-source component-level feedback for web apps.
 
 GitHub Pages publication source: branch `main`, directory `/ (root)`.
